@@ -40,12 +40,13 @@ def mission_one(r: robot):
     r.robot.straight(-50)
     r.robot.brake()
     r.robot.straight(-50)
-    r.robot.straight(-425)
+   # r.robot.straight(416)
     r.robot.turn(-90)
     r.robot.straight(155)
     r.ram.run_time(-2000,400)
-    r.robot.turn(-130)
+    r.robot.turn(-144)
     r.ram.run_time(2000,500)
+    r.robot.turn(-40)
     r.robot.straight(-2000)
 
 

@@ -18,6 +18,7 @@ from pybricks.tools import wait, StopWatch
 
 def mission_seven(r: robot):
     print("Running Mission 7")
+
     # Your code goes here...
     #Pierce code
 

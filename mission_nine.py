@@ -17,10 +17,9 @@ from robot import robot
 from pybricks.tools import wait, StopWatch
 #harrison code
 def mission_nine(r: robot):
-     print("Running Mission 9")
-     r.robot.straight(717)
-     r.robot.turn(15)
-     r.robot.straight(-750)
+     #chment motors and drive motors
+    r.robot.straight(550)
+    r.robot.straight(-650)
 
 ################################
 # KEEP THIS AT THE END OF THE FILE

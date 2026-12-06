@@ -19,9 +19,8 @@ from pybricks.tools import wait, StopWatch
 def mission_six(r: robot):
     print("Running Mission 6")
     # Your code goes here...
-    r.robot.straight(300)
-    r.robot.turn(-90)
-    r.robot.straight(4000)
+
+    r.robot.straight(5000)
 ################################
 # KEEP THIS AT THE END OF THE FILE
 # This redirects to running main.
